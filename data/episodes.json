@@ -417,7 +417,6 @@
     "guid": "3c16d5c4-a6b6-4090-b30d-adea55cf3c26"
   },
   {
-    "youtubeOnly": true,
     "ytTitle": "Is there a People CRISIS in AVIATION????? - James Parker - Venari Partners - The Flying High Club",
     "title": "Is there a people crisis in aviation?",
     "guest": "James Parker",
@@ -432,7 +431,8 @@
     "artwork": "guests/auto/art-ymzGuMXLCo.jpg",
     "ytPublished": "2026-02-06",
     "ytSeconds": 2666,
-    "photoSource": "upload"
+    "photoSource": "upload",
+    "guid": "505ffadf-c568-4933-875a-48b949e82850"
   },
   {
     "youtubeOnly": true,
